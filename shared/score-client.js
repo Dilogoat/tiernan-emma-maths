@@ -15,16 +15,18 @@ export function setActiveProfile(id) {
 }
 
 export async function loadScore(profileId, gameId) {
+  const localKey = profileId === 'guest' ? `score:${gameId}` : `score:${profileId}:${gameId}`;
+  const localRaw = localStorage.getItem(localKey);
+  const localFallback = localRaw ? JSON.parse(localRaw) : { score: 0, bestScore: 0 };
   if (profileId === 'guest') {
-    const raw = localStorage.getItem(`score:${gameId}`);
-    return raw ? JSON.parse(raw) : { score: 0, bestScore: 0 };
+    return localFallback;
   }
   try {
     const res = await fetch(`/api/scores/${profileId}/${gameId}`);
     if (!res.ok) throw new Error('fail');
     return await res.json();
   } catch {
-    return { score: 0, bestScore: 0 };
+    return localFallback;
   }
 }
 
@@ -35,8 +37,9 @@ export async function saveScore(profileId, gameId, data) {
     lastPlayed: new Date().toISOString(),
     meta: data.meta || {}
   };
+  const localKey = profileId === 'guest' ? `score:${gameId}` : `score:${profileId}:${gameId}`;
+  localStorage.setItem(localKey, JSON.stringify(payload));
   if (profileId === 'guest') {
-    localStorage.setItem(`score:${gameId}`, JSON.stringify(payload));
     return payload;
   }
   try {
