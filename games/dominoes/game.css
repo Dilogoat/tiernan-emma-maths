@@ -1,0 +1,41 @@
+.dm-hint, .dm-msg { text-align: center; color: #64748b; font-size: 0.95rem; }
+.dm-msg { min-height: 1.4em; margin: 8px 0; }
+
+.dm-chain {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin: 12px 0;
+  min-height: 48px;
+}
+
+.dm-dom {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 10px 14px;
+  border: 2px solid #64748b;
+  border-radius: 8px;
+  background: ivory;
+  color: #1e293b;
+}
+
+.dm-hand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.dm-dom.hand {
+  cursor: pointer;
+  background: #e0e7ff;
+  border-color: #667eea;
+  color: #3730a3;
+  min-height: 48px;
+}
+
+.dm-dom.hand:hover:not(.disabled) { background: #c7d2fe; transform: scale(1.05); }
+.dm-dom.hand.disabled { opacity: 0.4; cursor: not-allowed; }

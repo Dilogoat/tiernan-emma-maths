@@ -1,0 +1,43 @@
+.ws-panel { text-align: center; }
+
+.ws-words {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #334155;
+  font-size: clamp(0.8rem, 2.5vw, 0.95rem);
+}
+
+.ws-words .found { text-decoration: line-through; color: #94a3b8; }
+
+.ws-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: clamp(2px, 1vw, 4px);
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: 0 auto;
+}
+
+.ws-cell {
+  aspect-ratio: 1;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: clamp(0.7rem, 3.2vw, 1rem);
+  border: none;
+  border-radius: 6px;
+  background: #e2e8f0;
+  color: #1e293b;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.ws-cell.sel { background: #c4b5fd; }
+.ws-cell.found-cell { background: #86efac; }
+
+.ws-hint { margin-top: 10px; color: #64748b; font-weight: 600; font-size: clamp(0.8rem, 2.5vw, 0.9rem); }

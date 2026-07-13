@@ -1,0 +1,74 @@
+.math-problem {
+  text-align: center;
+  font-size: clamp(1.4rem, 6vw, 2.8rem);
+  font-weight: 700;
+  margin: clamp(8px, 2vw, 16px) 0 clamp(12px, 3vw, 24px);
+  color: #312e81;
+  line-height: 1.3;
+}
+
+.math-choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(8px, 2vw, 10px);
+  width: 100%;
+  max-width: min(420px, 100%);
+  margin: 0 auto;
+}
+
+.math-choices.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: min(480px, 100%);
+}
+
+.math-choices button {
+  font-family: inherit;
+  font-size: clamp(1rem, 4.5vw, 1.3rem);
+  font-weight: 700;
+  padding: clamp(12px, 3vw, 14px);
+  border: none;
+  border-radius: 12px;
+  background: #e0e7ff;
+  color: #3730a3;
+  cursor: pointer;
+  min-height: 52px;
+}
+
+.math-choices button.correct { background: #86efac; color: #14532d; }
+.math-choices button.wrong { background: #fecaca; color: #991b1b; }
+
+.math-streak, .math-hint {
+  text-align: center;
+  color: #64748b;
+  margin-top: clamp(8px, 2vw, 12px);
+  font-size: clamp(0.85rem, 2.5vw, 0.95rem);
+}
+
+.math-input-row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.math-input-row input {
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 12px 16px;
+  border: 2px solid #c7d2fe;
+  border-radius: 10px;
+  width: min(140px, 45vw);
+  text-align: center;
+  min-height: 44px;
+}
+
+.quiz-emoji {
+  text-align: center;
+  font-size: clamp(2.5rem, 12vw, 4.5rem);
+  margin-bottom: clamp(4px, 1.5vw, 8px);
+}
+
+@media (max-width: 480px) {
+  .math-choices.cols-3 { grid-template-columns: repeat(2, 1fr); }
+}

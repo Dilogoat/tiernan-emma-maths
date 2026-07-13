@@ -1,0 +1,41 @@
+.whack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(8px, 3vw, 12px);
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: clamp(10px, 2.5vw, 16px) auto;
+}
+
+.whack-hole {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 50%;
+  background: #78350f;
+  cursor: pointer;
+  font-size: clamp(1.8rem, 10vw, 2.5rem);
+  min-height: 72px;
+  position: relative;
+  overflow: hidden;
+}
+
+.whack-hole::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 30%, #92400e, #451a03);
+  border-radius: 50%;
+}
+
+.whack-hole.up::before {
+  content: '🐹';
+  position: relative;
+  z-index: 1;
+}
+
+.whack-timer {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #64748b;
+}

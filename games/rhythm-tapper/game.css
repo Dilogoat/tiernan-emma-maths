@@ -1,0 +1,33 @@
+.rt-panel { text-align: center; }
+
+.rt-msg { font-weight: 600; margin-bottom: 16px; color: #475569; }
+
+.rt-pads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(10px, 3vw, 16px);
+  width: 100%;
+  max-width: min(360px, 94vw);
+  margin: 0 auto 16px;
+}
+
+.rt-pad {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 16px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+  color: white;
+  cursor: pointer;
+  opacity: 0.65;
+  min-height: 72px;
+  transition: opacity 0.1s, transform 0.1s;
+}
+
+.rt-pad.lit { opacity: 1; transform: scale(1.06); }
+
+.rt-red { background: #ef4444; }
+.rt-blue { background: #3b82f6; }
+.rt-green { background: #22c55e; }
+.rt-yellow { background: #eab308; color: #422006; }

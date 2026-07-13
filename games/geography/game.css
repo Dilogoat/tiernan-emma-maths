@@ -1,0 +1,46 @@
+.geo-q {
+  text-align: center;
+  font-size: clamp(1.1rem, 4.5vw, 1.35rem);
+  font-weight: 600;
+  margin: 12px 0 20px;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.geo-flag {
+  font-size: clamp(3rem, 14vw, 4.5rem);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.geo-choices {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  max-width: min(420px, 100%);
+  margin: 0 auto;
+}
+
+.geo-choices button {
+  font-family: inherit;
+  font-size: clamp(0.95rem, 4vw, 1.1rem);
+  font-weight: 600;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #e0e7ff;
+  color: #3730a3;
+  cursor: pointer;
+  text-align: left;
+  min-height: 48px;
+}
+
+.geo-choices button.correct { background: #86efac; }
+.geo-choices button.wrong { background: #fecaca; }
+
+.geo-progress {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}

@@ -1,0 +1,43 @@
+.ck-panel { text-align: center; }
+
+.ck-msg { font-weight: 600; color: #475569; margin-bottom: 12px; }
+
+.ck-mode {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.ck-mode .game-btn.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.ck-board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0;
+  width: 100%;
+  max-width: min(420px, 94vw);
+  margin: 0 auto;
+  border: 3px solid #334155;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.ck-cell {
+  aspect-ratio: 1;
+  border: none;
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 44px;
+  padding: 0;
+}
+
+.ck-cell.light { background: #f1f5f9; cursor: default; }
+.ck-cell.dark { background: #78716c; }
+.ck-cell.sel { outline: 3px solid #5b21b6; z-index: 1; }
+.ck-cell.target { background: #86efac !important; }

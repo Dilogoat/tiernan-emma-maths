@@ -1,0 +1,69 @@
+.mm-panel { text-align: center; }
+
+.mm-msg { font-weight: 600; color: #475569; margin-bottom: 10px; font-size: clamp(0.85rem, 2.5vw, 0.95rem); }
+
+.mm-history {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+  min-height: 24px;
+}
+
+.mm-row, .mm-current {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 8px);
+}
+
+.mm-peg {
+  width: clamp(40px, 10vw, 44px);
+  height: clamp(40px, 10vw, 44px);
+  border-radius: 50%;
+  border: 2px solid #94a3b8;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.mm-peg.slot {
+  background: #f1f5f9;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+}
+
+.mm-peg.slot.active { border-color: #5b21b6; border-width: 3px; }
+
+.mm-feedback {
+  font-size: clamp(0.8rem, 2.5vw, 0.85rem);
+  color: #334155;
+  min-width: 44px;
+  text-align: left;
+}
+
+.mm-palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 8px);
+  margin: 12px 0;
+}
+
+.mm-palette .mm-peg {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  padding: 0;
+}
+
+.mm-palette .mm-peg:active { transform: scale(0.92); }
+
+.mm-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mm-actions .game-btn:disabled { opacity: 0.5; cursor: not-allowed; }

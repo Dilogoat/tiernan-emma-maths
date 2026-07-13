@@ -1,0 +1,50 @@
+.kk-hint { text-align: center; color: #64748b; font-size: clamp(0.85rem, 2.5vw, 0.95rem); margin-bottom: 10px; }
+
+.kk-wrap {
+  display: grid;
+  grid-template-columns: clamp(32px, 10vw, 40px) 1fr 1fr;
+  grid-template-rows: clamp(32px, 10vw, 40px) 1fr 1fr;
+  gap: clamp(3px, 1vw, 5px);
+  width: 100%;
+  max-width: min(360px, 94vw);
+  margin: 0 auto 12px;
+}
+
+.kk-corner { background: #334155; border-radius: 8px 0 0 0; }
+
+.kk-clue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e293b;
+  color: white;
+  font-weight: 700;
+  font-size: clamp(0.8rem, 2.5vw, 0.95rem);
+  border-radius: 8px;
+}
+
+.kk-clue.top { background: #475569; }
+.kk-clue.left { background: #475569; }
+
+.kk-cell {
+  font-family: inherit;
+  font-size: clamp(1.2rem, 5vw, 1.6rem);
+  font-weight: 700;
+  border: 2px solid #c7d2fe;
+  border-radius: 10px;
+  background: white;
+  color: #312e81;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.kk-cell.sel { border-color: #667eea; background: #eef2ff; }
+
+.kk-pad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.kk-num { min-width: 44px; min-height: 44px; padding: 10px 16px; }

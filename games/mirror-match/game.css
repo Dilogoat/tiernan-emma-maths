@@ -1,0 +1,47 @@
+.mm-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  width: 100%;
+  max-width: min(220px, 70vw);
+  margin: 0 auto;
+}
+
+.mm-grid.small { max-width: 100px; gap: 2px; }
+
+.mm-cell {
+  aspect-ratio: 1;
+  background: #f1f5f9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  min-height: 44px;
+}
+
+.mm-original { margin: 16px 0; }
+
+.mm-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: min(420px, 94vw);
+  margin: 0 auto;
+}
+
+.mm-opt {
+  font-family: inherit;
+  padding: 8px;
+  border: 3px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.mm-opt:hover { border-color: #c7d2fe; }
+.mm-opt.correct { border-color: #22c55e; background: #dcfce7; }
+.mm-opt.wrong { border-color: #ef4444; background: #fee2e2; }
+
+.math-hint { text-align: center; color: #64748b; font-size: 0.95rem; }

@@ -1,0 +1,26 @@
+.fp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(4px, 1.5vw, 6px);
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: clamp(10px, 2.5vw, 16px) auto;
+}
+
+.fp-tile {
+  aspect-ratio: 1;
+  font-family: inherit;
+  font-size: clamp(1rem, 5vw, 1.3rem);
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  background: #c7d2fe;
+  color: #312e81;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.fp-tile.empty {
+  background: transparent;
+  cursor: default;
+}

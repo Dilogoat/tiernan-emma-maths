@@ -1,0 +1,30 @@
+.pc-hint { text-align: center; color: #64748b; font-size: 0.95rem; margin-bottom: 12px; }
+
+.pc-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: 0 auto;
+}
+
+.pc-cell {
+  aspect-ratio: 1;
+  font-family: inherit;
+  font-size: clamp(1.2rem, 5vw, 1.8rem);
+  border: 2px solid #94a3b8;
+  border-radius: 10px;
+  background: #e0f2fe;
+  color: #0369a1;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.pc-cell.empty {
+  background: #f1f5f9;
+  border-color: transparent;
+  cursor: default;
+}
+
+.pc-cell:hover:not(.empty) { background: #bae6fd; }

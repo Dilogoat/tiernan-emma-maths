@@ -1,0 +1,89 @@
+.reaction-box {
+  width: min(360px, 94vw);
+  height: min(220px, 42vw);
+  margin: clamp(12px, 3vw, 20px) auto;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.1rem, 4.5vw, 1.6rem);
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s;
+}
+
+.reaction-box.wait { background: #fecaca; color: #991b1b; cursor: default; }
+.reaction-box.ready { background: #fef08a; color: #854d0e; cursor: default; }
+.reaction-box.go { background: #86efac; color: #14532d; }
+.reaction-box.too-soon { background: #cbd5e1; color: #475569; cursor: default; }
+
+.reaction-stats {
+  text-align: center;
+  color: #64748b;
+  font-size: clamp(0.85rem, 2.5vw, 0.95rem);
+  line-height: 1.6;
+}
+
+.reaction-stats strong { color: #5b21b6; font-size: clamp(1rem, 3.5vw, 1.2rem); }
+
+.puzzle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(3px, 1vw, 5px);
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: clamp(10px, 2.5vw, 16px) auto;
+  background: #334155;
+  padding: clamp(3px, 1vw, 5px);
+  border-radius: 12px;
+}
+
+.puzzle-tile {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 8px;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-family: inherit;
+  font-size: clamp(1rem, 4.5vw, 1.3rem);
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.puzzle-tile.empty { background: transparent; cursor: default; }
+
+.bubble-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: clamp(4px, 1.5vw, 6px);
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: clamp(10px, 2.5vw, 16px) auto;
+}
+
+.bubble {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  min-height: 44px;
+  opacity: 0.85;
+  transition: transform 0.1s;
+}
+
+.bubble:active { transform: scale(0.9); }
+.bubble.pop { animation: pop 0.2s forwards; }
+
+@keyframes pop {
+  to { transform: scale(1.4); opacity: 0; }
+}
+
+.bubble.c0 { background: #ef4444; }
+.bubble.c1 { background: #3b82f6; }
+.bubble.c2 { background: #22c55e; }
+.bubble.c3 { background: #eab308; }
+.bubble.c4 { background: #a855f7; }
+
+.game-actions { text-align: center; margin-top: 12px; }

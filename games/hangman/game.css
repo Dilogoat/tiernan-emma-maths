@@ -1,0 +1,59 @@
+.hm-word {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 16px 0;
+}
+
+.hm-letter {
+  width: clamp(28px, 8vw, 36px);
+  height: clamp(36px, 10vw, 44px);
+  border-bottom: 3px solid #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.2rem, 5vw, 1.5rem);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hm-keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  width: 100%;
+  max-width: min(420px, 100%);
+  margin: 0 auto;
+}
+
+.hm-key {
+  font-family: inherit;
+  font-size: clamp(0.85rem, 3.5vw, 1rem);
+  font-weight: 700;
+  width: clamp(36px, 9vw, 44px);
+  height: clamp(40px, 10vw, 44px);
+  min-height: 44px;
+  border: none;
+  border-radius: 8px;
+  background: #e0e7ff;
+  color: #3730a3;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.hm-key:disabled { opacity: 0.4; cursor: default; }
+.hm-key.good { background: #86efac; }
+.hm-key.bad { background: #fecaca; }
+
+.hm-status {
+  text-align: center;
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.hm-emoji { text-align: center; font-size: clamp(2rem, 10vw, 3rem); margin-bottom: 8px; }
+
+.hm-actions { text-align: center; margin-top: 16px; }

@@ -1,0 +1,63 @@
+.cw-hint { text-align: center; color: #64748b; font-size: clamp(0.85rem, 2.5vw, 0.95rem); margin-bottom: 10px; }
+
+.cw-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  width: 100%;
+  max-width: min(360px, 94vw);
+  margin: 0 auto 12px;
+}
+
+.cw-cell {
+  aspect-ratio: 1;
+  font-family: inherit;
+  font-size: clamp(0.65rem, 2.8vw, 0.85rem);
+  font-weight: 700;
+  border: 1px solid #94a3b8;
+  background: white;
+  color: #1e293b;
+  cursor: pointer;
+  white-space: pre-line;
+  line-height: 1.1;
+  padding: 2px;
+  min-height: 44px;
+}
+
+.cw-cell.block { background: #1e293b; border-color: #1e293b; cursor: default; }
+.cw-cell.sel { background: #eef2ff; border-color: #667eea; }
+
+.cw-clues {
+  font-size: clamp(0.85rem, 2.5vw, 0.9rem);
+  color: #475569;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.cw-clues p { margin: 4px 0; }
+
+.cw-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  width: 100%;
+  max-width: min(420px, 100%);
+  margin: 0 auto;
+}
+
+.cw-key {
+  font-family: inherit;
+  font-weight: 700;
+  width: clamp(36px, 9vw, 44px);
+  height: clamp(40px, 10vw, 44px);
+  border: none;
+  border-radius: 6px;
+  background: #e0e7ff;
+  color: #3730a3;
+  cursor: pointer;
+  font-size: clamp(0.8rem, 2.5vw, 0.85rem);
+  min-height: 44px;
+}
+
+.cw-key:hover { background: #c7d2fe; }

@@ -1,0 +1,27 @@
+.balloon-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.balloon {
+  font-family: inherit;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  font-weight: 700;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: transform 0.2s;
+}
+
+.balloon-num { color: #312e81; }
+
+.balloon.pop { transform: scale(1.2); opacity: 0.4; }
+.balloon.wrong .balloon-num { color: #991b1b; }

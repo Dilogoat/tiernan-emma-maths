@@ -1,0 +1,48 @@
+.piano-panel { text-align: center; }
+
+.piano-hint {
+  color: #64748b;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.piano-keys {
+  display: flex;
+  justify-content: center;
+  gap: clamp(4px, 1.5vw, 8px);
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.piano-key {
+  font-family: inherit;
+  flex: 1 1 44px;
+  min-width: 44px;
+  max-width: 64px;
+  min-height: 120px;
+  border: none;
+  border-radius: 0 0 10px 10px;
+  background: linear-gradient(180deg, #fff 0%, #e2e8f0 100%);
+  box-shadow: 0 4px 0 #94a3b8;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 12px;
+  transition: transform 0.05s, box-shadow 0.05s;
+  touch-action: manipulation;
+}
+
+.piano-key.pressed, .piano-key:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #94a3b8;
+  background: linear-gradient(180deg, #ede9fe 0%, #c4b5fd 100%);
+}
+
+.pk-label { font-weight: 700; font-size: 1rem; color: #334155; }
+.pk-emoji { font-size: 0.85rem; margin-top: 4px; }
+
+@media (max-width: 600px) {
+  .piano-key { min-height: 88px; min-width: 44px; }
+}

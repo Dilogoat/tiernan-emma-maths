@@ -1,0 +1,43 @@
+.sd-panel { text-align: center; }
+
+.sd-msg { font-weight: 600; color: #475569; margin-bottom: 8px; }
+.sd-title { font-weight: 700; font-size: 1.1rem; color: #5b21b6; margin-bottom: 16px; }
+
+.sd-scenes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 480px) {
+  .sd-scenes { grid-template-columns: 1fr; }
+}
+
+.sd-scene {
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.sd-label { font-weight: 600; font-size: 0.85rem; color: #64748b; margin-bottom: 8px; }
+
+.sd-emojis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.sd-emoji {
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  padding: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  font-family: inherit;
+}
+
+.sd-emoji:hover { border-color: #c4b5fd; }
+.sd-emoji.correct { border-color: #22c55e; background: #dcfce7; }

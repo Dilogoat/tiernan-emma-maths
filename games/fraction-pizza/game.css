@@ -1,0 +1,64 @@
+.pizza-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 12px 0 20px;
+}
+
+.pizza {
+  width: min(280px, 80vw);
+  height: min(280px, 80vw);
+  border-radius: 50%;
+  background: #fbbf24;
+  border: 6px solid #d97706;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 8px #fde68a;
+}
+
+.pizza-slice {
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(50% 50%, 50% 0%, 100% 0%, 100% 100%, 50% 100%);
+  background: #fcd34d;
+  transform-origin: 50% 50%;
+}
+
+.pizza-slice.eaten { background: transparent; }
+
+.pizza-center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(1.5rem, 6vw, 2rem);
+}
+
+.frac-prompt {
+  text-align: center;
+  font-size: clamp(1.1rem, 4vw, 1.3rem);
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+.frac-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.frac-choices button {
+  font-family: inherit;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  font-weight: 700;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #e0e7ff;
+  color: #3730a3;
+  cursor: pointer;
+  min-width: 64px;
+  min-height: 48px;
+}
+
+.frac-choices button.correct { background: #86efac; }
+.frac-choices button.wrong { background: #fecaca; }

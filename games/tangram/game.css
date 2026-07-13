@@ -1,0 +1,39 @@
+.tg-target {
+  text-align: center;
+  font-size: clamp(4rem, 18vw, 5.5rem);
+  margin: 8px 0;
+}
+
+.tg-name {
+  text-align: center;
+  font-weight: 700;
+  color: #312e81;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  margin-bottom: 8px;
+}
+
+.tg-pieces {
+  text-align: center;
+  font-size: clamp(1.1rem, 4vw, 1.4rem);
+  margin-bottom: 16px;
+  letter-spacing: 0.15em;
+}
+
+.tg-choices {
+  width: 100%;
+  max-width: min(420px, 100%);
+  margin: 0 auto;
+}
+
+.tg-choices button {
+  font-size: clamp(0.75rem, 2.8vw, 0.85rem);
+  padding: clamp(10px, 2.5vw, 12px) clamp(6px, 2vw, 8px);
+  line-height: 1.25;
+  min-height: 48px;
+}
+
+@media (max-width: 480px) {
+  .tg-target { font-size: clamp(3rem, 16vw, 4rem); margin: 4px 0; }
+  .tg-pieces { letter-spacing: 0.08em; margin-bottom: 12px; }
+  .tg-choices button { min-height: 44px; }
+}

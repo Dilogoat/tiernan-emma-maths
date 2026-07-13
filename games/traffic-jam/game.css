@@ -1,0 +1,49 @@
+.tj-panel { text-align: center; }
+
+.tj-msg { font-weight: 600; color: #475569; margin-bottom: 12px; font-size: 0.95rem; }
+
+.tj-board {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+  width: 100%;
+  max-width: min(420px, 94vw);
+  margin: 0 auto;
+  background: #334155;
+  padding: 6px;
+  border-radius: 12px;
+}
+
+.tj-cell {
+  aspect-ratio: 1;
+  background: #64748b;
+  border-radius: 4px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.2rem, 5vw, 1.6rem);
+}
+
+.tj-cell.exit { background: #86efac; }
+
+.tj-car {
+  background: #475569;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.tj-car.red { background: #fca5a5; }
+.tj-car.sel { border-color: #5b21b6; }
+
+.tj-body { background: #94a3b8; }
+.tj-body.red { background: #f87171; }
+
+.tj-arrows {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.tj-arrows .game-btn { min-width: 100px; }

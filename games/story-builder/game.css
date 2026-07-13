@@ -1,0 +1,48 @@
+.sb-hint {
+  text-align: center;
+  color: #64748b;
+  font-size: clamp(0.85rem, 2.5vw, 0.95rem);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.sb-story {
+  background: #fef3c7;
+  border-radius: 14px;
+  padding: clamp(12px, 3vw, 16px);
+  min-height: 80px;
+  font-size: clamp(0.95rem, 3vw, 1.05rem);
+  line-height: 1.5;
+  color: #78350f;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.sb-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(8px, 2vw, 10px);
+}
+
+.sb-card {
+  font-family: inherit;
+  font-size: clamp(0.85rem, 2.8vw, 0.9rem);
+  font-weight: 600;
+  padding: clamp(12px, 3vw, 14px) clamp(8px, 2vw, 10px);
+  border: 2px solid #c7d2fe;
+  border-radius: 12px;
+  background: white;
+  color: #3730a3;
+  cursor: pointer;
+  min-height: 56px;
+  text-align: center;
+}
+
+.sb-card:hover { background: #eef2ff; border-color: #667eea; }
+
+.game-btn { display: block; margin: 16px auto 0; }
+
+@media (max-width: 600px) {
+  .sb-cards { grid-template-columns: 1fr; }
+  .sb-card { min-height: 48px; }
+}

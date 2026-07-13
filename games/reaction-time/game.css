@@ -1,0 +1,19 @@
+.react-pad {
+  display: block;
+  width: min(280px, 90vw);
+  height: min(200px, 45vw);
+  margin: 20px auto;
+  border: none;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: clamp(1.2rem, 5vw, 1.6rem);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.react-pad.idle { background: #e2e8f0; color: #475569; }
+.react-pad.wait { background: #fecaca; color: #991b1b; }
+.react-pad.ready { background: #86efac; color: #14532d; }
+.react-pad.early { background: #fde68a; color: #92400e; }
+.react-pad.done { background: #c7d2fe; color: #3730a3; }

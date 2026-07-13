@@ -1,0 +1,49 @@
+.draw-panel { text-align: center; }
+
+.draw-tools, .draw-sizes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 8px);
+  margin-bottom: 10px;
+}
+
+.draw-color {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.draw-color.active { border-color: #5b21b6; transform: scale(1.1); }
+
+.draw-size {
+  font-family: inherit;
+  width: 44px;
+  height: 44px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f1f5f9;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.draw-size.active { border-color: #5b21b6; background: #ede9fe; }
+
+.draw-canvas {
+  width: 100%;
+  max-width: min(520px, 100%);
+  aspect-ratio: 4 / 3;
+  max-height: min(360px, 55vh);
+  border: 3px solid #cbd5e1;
+  border-radius: 12px;
+  touch-action: none;
+  cursor: crosshair;
+  display: block;
+  margin: 0 auto;
+}
+
+.draw-actions { margin-top: 10px; }

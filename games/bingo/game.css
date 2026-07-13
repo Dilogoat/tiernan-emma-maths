@@ -1,0 +1,53 @@
+.bingo-panel { text-align: center; }
+
+.bingo-called {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #5b21b6;
+  margin-bottom: 12px;
+  min-height: 1.5em;
+}
+
+.bingo-header {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: 0 auto 4px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #5b21b6;
+}
+
+.bingo-card {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  width: 100%;
+  max-width: min(400px, 94vw);
+  margin: 0 auto 16px;
+}
+
+.bingo-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2e8f0;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: clamp(0.7rem, 3vw, 0.95rem);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.bingo-cell.marked { background: #86efac; }
+.bingo-cell.free { background: #fde68a; cursor: default; }
+
+.bingo-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

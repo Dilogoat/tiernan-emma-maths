@@ -1,0 +1,38 @@
+.c4-board {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: clamp(3px, 1vw, 5px);
+  width: 100%;
+  max-width: min(420px, 94vw);
+  margin: 0 auto 12px;
+  padding: clamp(6px, 2vw, 10px);
+  background: #1d4ed8;
+  border-radius: 12px;
+}
+
+.c4-col {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: clamp(3px, 1vw, 5px);
+  cursor: pointer;
+  min-width: 0;
+}
+
+.c4-cell {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #e2e8f0;
+  min-width: 0;
+}
+
+.c4-cell.p1 { background: #ef4444; }
+.c4-cell.p2 { background: #eab308; }
+
+.c4-status {
+  text-align: center;
+  font-size: clamp(0.85rem, 2.5vw, 0.95rem);
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.c4-actions { text-align: center; }

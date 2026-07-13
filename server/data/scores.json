@@ -1,0 +1,28 @@
+{
+  "emma": {
+    "spot-difference": {
+      "score": 210,
+      "bestScore": 210,
+      "lastPlayed": "2026-07-12T10:06:37.789596+00:00",
+      "meta": {}
+    },
+    "find-pair": {
+      "score": 100,
+      "bestScore": 100,
+      "lastPlayed": "2026-07-12T10:07:45.396766+00:00",
+      "meta": {}
+    },
+    "snake": {
+      "score": 10,
+      "bestScore": 10,
+      "lastPlayed": "2026-07-12T10:08:18.443820+00:00",
+      "meta": {}
+    },
+    "memory": {
+      "score": 130,
+      "bestScore": 130,
+      "lastPlayed": "2026-07-12T10:10:40.299487+00:00",
+      "meta": {}
+    }
+  }
+}

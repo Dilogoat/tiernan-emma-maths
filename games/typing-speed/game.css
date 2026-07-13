@@ -1,0 +1,18 @@
+.ts-word {
+  text-align: center;
+  font-size: clamp(2rem, 10vw, 3rem);
+  font-weight: 700;
+  color: #312e81;
+  letter-spacing: 0.08em;
+  margin: 20px 0;
+}
+
+.ts-hint, .ts-msg {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.ts-msg { min-height: 1.4em; margin-top: 8px; }
+
+#input.wrong { border-color: #ef4444; background: #fee2e2; }
