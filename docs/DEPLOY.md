@@ -1,28 +1,37 @@
-# Free hosting on GitHub Pages (HTTPS included)
+# Hosting — games.sytes.net on Hetzner (no TXT records)
 
-## Live site
+GitHub Pages needs a TXT record for custom domains. **NO-IP free tier does not support TXT**, so use your Hetzner server instead (same as paulflood.sytes.net and parts.sytes.net).
 
-After the first successful deploy:
+## Live URLs
 
-**https://dilogoat.github.io/tiernan-emma-maths/**
+| URL | Host |
+|-----|------|
+| **https://games.sytes.net** | Hetzner + Let's Encrypt (NO-IP A record) |
+| https://dilogoat.github.io/tiernan-emma-maths/ | GitHub Pages backup (free) |
 
-## Custom domain (optional)
+## NO-IP setup
 
-To use e.g. `games.sytes.net`:
+Create hostname **`games`** → points to **`167.233.219.134`**
 
-1. In NO-IP, create hostname `games` → same target as your other sytes.net hosts (or CNAME to `dilogoat.github.io` if NO-IP supports it).
-2. In GitHub: repo **Settings → Pages → Custom domain** → enter `games.sytes.net`.
-3. Add a `CNAME` file in the repo root containing `games.sytes.net` (GitHub may add this automatically).
+No TXT record required.
 
-## How it works
+## Deploy to Hetzner
 
-- Static HTML/JS games deploy automatically on every push to `master`.
-- **No server cost** — GitHub Pages is free for public repos.
-- Scores for Tiernan/Emma profiles save to **localStorage** on the web (no cross-device sync without a backend). Run `server/server.py` locally for full API sync at home.
+```powershell
+cd deploy\hetzner
+.\deploy.ps1
+```
 
-## Local dev
+Updates static files under `/opt/games` and reloads Caddy on the shared server.
+
+## GitHub Pages
+
+Remove custom domain in repo **Settings → Pages** if you added `games.sytes.net` there — Hetzner serves it instead.
+
+Pushes to `master` still update the github.io backup URL automatically.
+
+## Local dev (with score API)
 
 ```powershell
 python server/server.py
-# open http://localhost:3000
 ```

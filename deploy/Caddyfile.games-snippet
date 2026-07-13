@@ -1,0 +1,7 @@
+# Appended to Paul Flood Caddyfile by tiernan-emma-maths deploy
+{$GAMES_DOMAIN} {
+  root * /srv/games
+  encode gzip zstd
+  file_server
+  try_files {path} {path}/ /index.html
+}
