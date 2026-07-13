@@ -1,4 +1,4 @@
-# Hosting — games.sytes.net on Hetzner (no TXT records)
+# Hosting — games-thing.sytes.net on Hetzner (no TXT records)
 
 GitHub Pages needs a TXT record for custom domains. **NO-IP free tier does not support TXT**, so use your Hetzner server instead (same as paulflood.sytes.net and parts.sytes.net).
 
@@ -6,12 +6,12 @@ GitHub Pages needs a TXT record for custom domains. **NO-IP free tier does not s
 
 | URL | Host |
 |-----|------|
-| **https://games.sytes.net** | Hetzner + Let's Encrypt (NO-IP A record) |
+| **https://games-thing.sytes.net** | Hetzner + Let's Encrypt (NO-IP hostname) |
 | https://dilogoat.github.io/tiernan-emma-maths/ | GitHub Pages backup (free) |
 
 ## NO-IP setup
 
-Create hostname **`games`** → points to **`167.233.219.134`**
+Create hostname **`games-thing`** → points to **`167.233.219.134`**
 
 No TXT record required.
 
@@ -22,13 +22,9 @@ cd deploy\hetzner
 .\deploy.ps1
 ```
 
-Updates static files under `/opt/games` and reloads Caddy on the shared server.
-
 ## GitHub Pages
 
-Remove custom domain in repo **Settings → Pages** if you added `games.sytes.net` there — Hetzner serves it instead.
-
-Pushes to `master` still update the github.io backup URL automatically.
+Remove any custom domain in repo **Settings → Pages** — Hetzner serves the sytes.net hostname.
 
 ## Local dev (with score API)
 

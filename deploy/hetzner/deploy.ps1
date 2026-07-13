@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-  Deploy static games hub to shared Hetzner server (games.sytes.net via NO-IP).
+  Deploy static games hub to shared Hetzner server (games-thing.sytes.net via NO-IP).
 
 .EXAMPLE
   .\deploy.ps1
@@ -9,7 +9,7 @@
 [CmdletBinding()]
 param(
   [string]$ServerIp = "167.233.219.134",
-  [string]$GamesDomain = "games.sytes.net",
+  [string]$GamesDomain = "games-thing.sytes.net",
   [string]$SshUser = "root",
   [string]$SshKey = "$env:USERPROFILE\.ssh\id_ed25519",
   [string]$RemoteDir = "/opt/games",
